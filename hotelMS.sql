@@ -1,0 +1,26 @@
+use hotelMS;
+show databases;
+create table login(username varchar(25) PRIMARY KEY,password varchar(25) NOT NULL);
+select*from login;
+insert into login values('Akhilesh','123456789');
+create table room(roomnumber varchar(20),availability varchar(20),cleaning_status varchar(20),room_rent varchar(20),bed_type varchar(20));
+select*from room;
+create table employee(name varchar(20) NOT NULL,age varchar(2),gender varchar(20),job varchar(20),salary varchar(20),phone_no varchar(10),aadhar_no varchar(
+12) PRIMARY KEY,email_id varchar(20));
+select*from employee;
+create table driver(name varchar(20) NOT NULL,age varchar(2),gender varchar(20),car_company varchar(20),car_name varchar(20),available varchar(20),location varchar(20));
+select*from driver;
+create table admin_login(admin varchar(25) PRIMARY KEY,password varchar(25) NOT NULL);
+select*from admin_login;
+insert into admin_login values('av_coder',123456);
+create table department(department varchar(80),budget varchar(50));
+select*from department;
+insert into department values('office','500000');
+insert into department values('Housekeeping','400000');
+insert into department values('Food','800000');
+insert into department values('Kitchen','200000');
+insert into department values('Security','600000');
+delete from department;
+delete from customer;
+create table customer(name varchar(20),id_proof varchar(20),id_number varchar(20),gender varchar(20),country varchar(30),room varchar(10),check_in_time varchar(80),deposit varchar(30));
+select*from customer;
